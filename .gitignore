@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.npm-cache/
+.vercel/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
